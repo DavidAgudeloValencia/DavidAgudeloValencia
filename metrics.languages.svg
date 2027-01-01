@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="155.72988039658767" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="155.72988039658767" y="0" width="135.58710972672696" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="291.31699012331467" y="0" width="64.16813895659591" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="355.48512907991056" y="0" width="57.1101347389813" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="412.5952638188919" y="0" width="26.19061538831286" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="438.78587920720474" y="0" width="21.214120792795292" height="8" fill="#f7523f"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="158.05756623552656" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="158.05756623552656" y="0" width="134.61459476567148" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="292.67216100119805" y="0" width="63.412924040208324" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="356.0850850414064" y="0" width="56.44052845916891" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="412.5256135005753" y="0" width="25.8823698363575" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="438.4079833369328" y="0" width="21.592016663067234" height="8" fill="#f7523f"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,7 +38,7 @@
                                 PHP
                             </div>
                             <small>
-                                <div>33.85%</div>
+                                <div>34.36%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -49,7 +49,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>13.95%</div>
+                                <div>13.79%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -60,7 +60,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>5.69%</div>
+                                <div>5.63%</div>
                             </small>
                         </div>
                     </section>
@@ -73,7 +73,7 @@
                                 Vue
                             </div>
                             <small>
-                                <div>29.48%</div>
+                                <div>29.26%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -84,7 +84,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>12.42%</div>
+                                <div>12.27%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -95,7 +95,7 @@
                                 Blade
                             </div>
                             <small>
-                                <div>4.61%</div>
+                                <div>4.69%</div>
                             </small>
                         </div>
                     </section>
